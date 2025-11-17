@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Панель реєстрації</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>Реєстрація користувача</h2>
+
+        <form id="registerForm" novalidate>
+            
+            <div class="form-group">
+                <label>Ім'я</label>
+                <input type="text" id="firstName" required />
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label>Прізвище</label>
+                <input type="text" id="lastName" required />
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" id="email" required />
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label>Пароль</label>
+                <input type="password" id="password" required />
+                <small class="error"></small>
+
+                <div class="show-pass">
+                    <input type="checkbox" id="showPass" />
+                    <label for="showPass">Показати пароль</label>
+                </div>
+            </div>
+
+            <button id="submitBtn" disabled>Відправити</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
